@@ -1,7 +1,7 @@
 services:
   nginx:
     image: nginx:stable-alpine
-    container_name: rezepte-nginx
+    container_name: ingress-nginx
     restart: unless-stopped
     network_mode: host
     volumes:
